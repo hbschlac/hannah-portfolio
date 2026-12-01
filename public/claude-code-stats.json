@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T18:00:12+00:00",
+  "generated_at": "2026-12-01T18:00:11+00:00",
   "total": {
-    "hours": 1587.4,
-    "sessions": 1108,
+    "hours": 1593.4,
+    "sessions": 1115,
     "commits": 362,
-    "days_active": 164,
+    "days_active": 165,
     "first_month": "2026-02",
-    "latest_month": "2026-11"
+    "latest_month": "2026-12"
   },
   "months": [
     {
@@ -258,7 +258,7 @@
     },
     {
       "month": "2026-11",
-      "sessions": 183,
+      "sessions": 185,
       "hours": 131.7,
       "avg_per_week_hours": 30.7,
       "max_session_hours": 6.0,
@@ -290,6 +290,24 @@
           "label": "other personal project",
           "hours": 0.0,
           "share": 0.0
+        }
+      ],
+      "partial": false
+    },
+    {
+      "month": "2026-12",
+      "sessions": 5,
+      "hours": 6.0,
+      "avg_per_week_hours": 42.1,
+      "max_session_hours": 6.0,
+      "days_active": 1,
+      "avg_length_min": 72,
+      "commits": 0,
+      "top_projects": [
+        {
+          "label": "personal portfolio & tools",
+          "hours": 6.0,
+          "share": 100.0
         }
       ],
       "partial": true

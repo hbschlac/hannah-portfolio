@@ -1,15 +1,5 @@
 [
   {
-    "generated_at": "2026-09-28T23:27:29.030655+00:00",
-    "vibe_score": 65,
-    "theme_scores": {
-      "does_it_work": 76,
-      "do_i_know": 67,
-      "any_mess": 52
-    },
-    "biggest_lever": "debug_spiral"
-  },
-  {
     "generated_at": "2026-09-29T17:00:37.506621+00:00",
     "vibe_score": 63,
     "theme_scores": {
@@ -514,6 +504,16 @@
     "vibe_score": 50,
     "theme_scores": {
       "does_it_work": 40,
+      "do_i_know": 57,
+      "any_mess": 52
+    },
+    "biggest_lever": "debug_spiral"
+  },
+  {
+    "generated_at": "2026-12-01T18:00:29.191906+00:00",
+    "vibe_score": 50,
+    "theme_scores": {
+      "does_it_work": 41,
       "do_i_know": 57,
       "any_mess": 52
     },
