@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T18:11:46.308889+00:00",
+  "generated_at": "2026-12-03T18:03:22.995410+00:00",
   "window_days": 90,
-  "vibe_score": 50,
-  "verdict": "decent",
+  "vibe_score": 46,
+  "verdict": "mid",
   "biggest_lever": "debug_spiral",
   "focus": {
     "metric": "debug_spiral",
@@ -60,7 +60,7 @@
         "mttf",
         "cron_health"
       ],
-      "score": 42,
+      "score": 28,
       "weakest_metric": "broken_in_prod",
       "weakest_score": 25
     },
@@ -115,44 +115,44 @@
       "how_to_improve": "The damning pattern: ship \u2192 site breaks \u2192 hotfix. Before merging, run the actual user flow once in preview. For auth/payments/data writes, do it in prod after the deploy lands."
     },
     "uptime": {
-      "value": "638ms",
+      "value": "1298ms",
       "raw": {
         "sites": {
           "https://schlacter.me": {
             "status": 200,
-            "ttfb_ms": 251
+            "ttfb_ms": 1332
           },
           "https://www.muse.shopping": {
             "status": 503,
-            "ttfb_ms": 213
+            "ttfb_ms": 76
           },
           "https://kindle.schlacter.me": {
             "status": 200,
-            "ttfb_ms": 1024
+            "ttfb_ms": 1265
           }
         },
         "ok_rate": 0.67,
-        "avg_ttfb_ms": 638,
+        "avg_ttfb_ms": 1298,
         "unreachable": []
       },
-      "score": 51,
+      "score": 26,
       "unmeasured": false,
       "caption": "avg time to first byte across live sites",
       "examples": [
         {
-          "url": "https://kindle.schlacter.me",
-          "status": 200,
-          "ttfb_ms": 1024
-        },
-        {
           "url": "https://schlacter.me",
           "status": 200,
-          "ttfb_ms": 251
+          "ttfb_ms": 1332
+        },
+        {
+          "url": "https://kindle.schlacter.me",
+          "status": 200,
+          "ttfb_ms": 1265
         },
         {
           "url": "https://www.muse.shopping",
           "status": 503,
-          "ttfb_ms": 213
+          "ttfb_ms": 76
         }
       ],
       "examples_label": "Live site response times (slowest first)",
@@ -186,23 +186,30 @@
       "how_to_improve": "Long delays mean bugs lived in prod unnoticed. Add a smoke-check on the routes you care about. Get failure alerts to your phone for at least one path per site."
     },
     "cron_health": {
-      "value": "1 stale",
+      "value": "2 stale",
       "raw": {
-        "healthy": 2,
-        "stale": 1,
+        "healthy": 1,
+        "stale": 2,
         "disabled": 3,
         "no_data": 0,
         "total_enabled": 3
       },
-      "score": 67,
+      "score": 33,
       "caption": "scheduled tasks firing on time (stale = >2\u00d7 expected period)",
       "examples": [
         {
           "task": "vibe-coach-weekly",
           "last_run": "2026-11-28",
-          "days_stale": 4.1,
+          "days_stale": 5.1,
           "expected_period_days": 1.0,
-          "ratio": 4.1
+          "ratio": 5.1
+        },
+        {
+          "task": "vercel-deploy-fixer",
+          "last_run": "2026-12-03",
+          "days_stale": 0.5,
+          "expected_period_days": 0.2,
+          "ratio": 2.9
         }
       ],
       "examples_label": "Stale scheduled tasks",
