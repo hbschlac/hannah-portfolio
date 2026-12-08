@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T18:16:29.483634+00:00",
+  "generated_at": "2026-12-08T18:33:12.171010+00:00",
   "window_days": 90,
-  "vibe_score": 48,
+  "vibe_score": 49,
   "verdict": "mid",
   "biggest_lever": "debug_spiral",
   "focus": {
@@ -60,7 +60,7 @@
         "mttf",
         "cron_health"
       ],
-      "score": 36,
+      "score": 38,
       "weakest_metric": "broken_in_prod",
       "weakest_score": 25
     },
@@ -115,44 +115,44 @@
       "how_to_improve": "The damning pattern: ship \u2192 site breaks \u2192 hotfix. Before merging, run the actual user flow once in preview. For auth/payments/data writes, do it in prod after the deploy lands."
     },
     "uptime": {
-      "value": "1324ms",
+      "value": "1157ms",
       "raw": {
         "sites": {
           "https://schlacter.me": {
             "status": 200,
-            "ttfb_ms": 1297
+            "ttfb_ms": 1114
           },
           "https://www.muse.shopping": {
             "status": 503,
-            "ttfb_ms": 93
+            "ttfb_ms": 82
           },
           "https://kindle.schlacter.me": {
             "status": 200,
-            "ttfb_ms": 1352
+            "ttfb_ms": 1200
           }
         },
         "ok_rate": 0.67,
-        "avg_ttfb_ms": 1324,
+        "avg_ttfb_ms": 1157,
         "unreachable": []
       },
-      "score": 25,
+      "score": 31,
       "unmeasured": false,
       "caption": "avg time to first byte across live sites",
       "examples": [
         {
           "url": "https://kindle.schlacter.me",
           "status": 200,
-          "ttfb_ms": 1352
+          "ttfb_ms": 1200
         },
         {
           "url": "https://schlacter.me",
           "status": 200,
-          "ttfb_ms": 1297
+          "ttfb_ms": 1114
         },
         {
           "url": "https://www.muse.shopping",
           "status": 503,
-          "ttfb_ms": 93
+          "ttfb_ms": 82
         }
       ],
       "examples_label": "Live site response times (slowest first)",
@@ -200,9 +200,9 @@
         {
           "task": "vibe-coach-weekly",
           "last_run": "2026-12-05",
-          "days_stale": 2.1,
+          "days_stale": 3.1,
           "expected_period_days": 1.0,
-          "ratio": 2.1
+          "ratio": 3.1
         }
       ],
       "examples_label": "Stale scheduled tasks",
@@ -238,7 +238,7 @@
       "value": "6.0h",
       "raw": {
         "date": "2026-11-29",
-        "total_sessions": 545
+        "total_sessions": 547
       },
       "score": 0,
       "caption": "longest single debug spiral, capped 6h",
