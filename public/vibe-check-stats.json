@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-09T19:21:12.813247+00:00",
+  "generated_at": "2026-12-10T19:04:01.775231+00:00",
   "window_days": 90,
-  "vibe_score": 59,
+  "vibe_score": 56,
   "verdict": "decent",
-  "biggest_lever": "debug_spiral",
+  "biggest_lever": "cron_health",
   "focus": {
-    "metric": "debug_spiral",
-    "headline": "Stop the 6-hour loops",
+    "metric": "cron_health",
+    "headline": "Get scheduled tasks firing reliably",
     "score": 0,
     "actions": [
-      "Worst loop was 6.0h in Library-Application-Support-Claude-scratch-workspaces-5482ddf7-1e62-45cb-bcee-79d7c6426477-7e6d6b00-e018-4d7a-b19c-b05d6b9b146f-scratch-2026-11-16-a89654 \u2014 when 3 hours in and looping, stop. Restart with a written goal.",
-      "Set a personal 2-hour timer on hard debugging sessions before walking away."
+      "Pre-approve tools on `vibe-coach-weekly` via 'Run now' (stale 5.1d, expected period 1.0d).",
+      "Pre-approve tools on `git-sync-fixer` via 'Run now' (stale 2.5d, expected period 1.0d).",
+      "Pre-approve tools on `vercel-deploy-fixer` via 'Run now' (stale 1.8d, expected period 0.2d)."
     ]
   },
   "improver_activity": {
@@ -60,9 +61,9 @@
         "mttf",
         "cron_health"
       ],
-      "score": 78,
+      "score": 67,
       "weakest_metric": "cron_health",
-      "weakest_score": 33
+      "weakest_score": 0
     },
     "do_i_know": {
       "label": "Do I know what I'm doing?",
@@ -170,30 +171,37 @@
       "how_to_improve": "Already perfect on this one."
     },
     "cron_health": {
-      "value": "2 stale",
+      "value": "3 stale",
       "raw": {
-        "healthy": 1,
-        "stale": 2,
+        "healthy": 0,
+        "stale": 3,
         "disabled": 3,
         "no_data": 0,
         "total_enabled": 3
       },
-      "score": 33,
+      "score": 0,
       "caption": "scheduled tasks firing on time (stale = >2\u00d7 expected period)",
       "examples": [
         {
           "task": "vibe-coach-weekly",
           "last_run": "2026-12-05",
-          "days_stale": 4.1,
+          "days_stale": 5.1,
           "expected_period_days": 1.0,
-          "ratio": 4.1
+          "ratio": 5.1
+        },
+        {
+          "task": "git-sync-fixer",
+          "last_run": "2026-12-08",
+          "days_stale": 2.5,
+          "expected_period_days": 1.0,
+          "ratio": 2.5
         },
         {
           "task": "vercel-deploy-fixer",
           "last_run": "2026-12-09",
-          "days_stale": 0.8,
+          "days_stale": 1.8,
           "expected_period_days": 0.2,
-          "ratio": 4.7
+          "ratio": 10.6
         }
       ],
       "examples_label": "Stale scheduled tasks",
@@ -216,7 +224,7 @@
       "value": "6.0h",
       "raw": {
         "date": "2026-11-29",
-        "total_sessions": 548
+        "total_sessions": 544
       },
       "score": 0,
       "caption": "longest single debug spiral, capped 6h",
