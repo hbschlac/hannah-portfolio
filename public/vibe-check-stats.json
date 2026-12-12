@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:20:51.007735+00:00",
+  "generated_at": "2026-12-12T19:04:23.956140+00:00",
   "window_days": 90,
   "vibe_score": 56,
   "verdict": "decent",
@@ -9,9 +9,9 @@
     "headline": "Get scheduled tasks firing reliably",
     "score": 0,
     "actions": [
-      "Pre-approve tools on `vibe-coach-weekly` via 'Run now' (stale 6.1d, expected period 1.0d).",
-      "Pre-approve tools on `git-sync-fixer` via 'Run now' (stale 3.5d, expected period 1.0d).",
-      "Pre-approve tools on `vercel-deploy-fixer` via 'Run now' (stale 2.8d, expected period 0.2d)."
+      "Pre-approve tools on `vibe-coach-weekly` via 'Run now' (stale 7.1d, expected period 1.0d).",
+      "Pre-approve tools on `git-sync-fixer` via 'Run now' (stale 4.5d, expected period 1.0d).",
+      "Pre-approve tools on `vercel-deploy-fixer` via 'Run now' (stale 3.8d, expected period 0.2d)."
     ]
   },
   "improver_activity": {
@@ -185,23 +185,23 @@
         {
           "task": "vibe-coach-weekly",
           "last_run": "2026-12-05",
-          "days_stale": 6.1,
+          "days_stale": 7.1,
           "expected_period_days": 1.0,
-          "ratio": 6.1
+          "ratio": 7.1
         },
         {
           "task": "git-sync-fixer",
           "last_run": "2026-12-08",
-          "days_stale": 3.5,
+          "days_stale": 4.5,
           "expected_period_days": 1.0,
-          "ratio": 3.5
+          "ratio": 4.5
         },
         {
           "task": "vercel-deploy-fixer",
           "last_run": "2026-12-09",
-          "days_stale": 2.8,
+          "days_stale": 3.8,
           "expected_period_days": 0.2,
-          "ratio": 16.6
+          "ratio": 22.6
         }
       ],
       "examples_label": "Stale scheduled tasks",
@@ -224,7 +224,7 @@
       "value": "6.0h",
       "raw": {
         "date": "2026-11-29",
-        "total_sessions": 538
+        "total_sessions": 532
       },
       "score": 0,
       "caption": "longest single debug spiral, capped 6h",
