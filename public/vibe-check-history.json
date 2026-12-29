@@ -510,10 +510,10 @@
     "biggest_lever": "cron_health"
   },
   {
-    "generated_at": "2026-12-29T00:04:20.163367+00:00",
-    "vibe_score": 50,
+    "generated_at": "2026-12-29T18:19:25.171719+00:00",
+    "vibe_score": 51,
     "theme_scores": {
-      "does_it_work": 40,
+      "does_it_work": 44,
       "do_i_know": 57,
       "any_mess": 52
     },
