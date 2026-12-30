@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T18:19:25.171719+00:00",
+  "generated_at": "2026-12-30T18:05:32.200560+00:00",
   "window_days": 90,
-  "vibe_score": 51,
+  "vibe_score": 50,
   "verdict": "decent",
   "biggest_lever": "cron_health",
   "focus": {
@@ -9,9 +9,9 @@
     "headline": "Get scheduled tasks firing reliably",
     "score": 0,
     "actions": [
-      "Pre-approve tools on `vibe-coach-weekly` via 'Run now' (stale 24.1d, expected period 1.0d).",
-      "Pre-approve tools on `git-sync-fixer` via 'Run now' (stale 21.5d, expected period 1.0d).",
-      "Pre-approve tools on `vercel-deploy-fixer` via 'Run now' (stale 20.7d, expected period 0.2d)."
+      "Pre-approve tools on `vibe-coach-weekly` via 'Run now' (stale 25.1d, expected period 1.0d).",
+      "Pre-approve tools on `git-sync-fixer` via 'Run now' (stale 22.4d, expected period 1.0d).",
+      "Pre-approve tools on `vercel-deploy-fixer` via 'Run now' (stale 21.7d, expected period 0.2d)."
     ]
   },
   "improver_activity": {
@@ -61,7 +61,7 @@
         "mttf",
         "cron_health"
       ],
-      "score": 44,
+      "score": 40,
       "weakest_metric": "cron_health",
       "weakest_score": 0
     },
@@ -116,44 +116,44 @@
       "how_to_improve": "The damning pattern: ship \u2192 site breaks \u2192 hotfix. Before merging, run the actual user flow once in preview. For auth/payments/data writes, do it in prod after the deploy lands."
     },
     "uptime": {
-      "value": "574ms",
+      "value": "1000ms",
       "raw": {
         "sites": {
           "https://schlacter.me": {
             "status": 200,
-            "ttfb_ms": 938
+            "ttfb_ms": 944
           },
           "https://www.muse.shopping": {
             "status": 503,
-            "ttfb_ms": 100
+            "ttfb_ms": 103
           },
           "https://kindle.schlacter.me": {
             "status": 200,
-            "ttfb_ms": 211
+            "ttfb_ms": 1057
           }
         },
         "ok_rate": 0.67,
-        "avg_ttfb_ms": 574,
+        "avg_ttfb_ms": 1000,
         "unreachable": []
       },
-      "score": 53,
+      "score": 37,
       "unmeasured": false,
       "caption": "avg time to first byte across live sites",
       "examples": [
         {
-          "url": "https://schlacter.me",
-          "status": 200,
-          "ttfb_ms": 938
-        },
-        {
           "url": "https://kindle.schlacter.me",
           "status": 200,
-          "ttfb_ms": 211
+          "ttfb_ms": 1057
+        },
+        {
+          "url": "https://schlacter.me",
+          "status": 200,
+          "ttfb_ms": 944
         },
         {
           "url": "https://www.muse.shopping",
           "status": 503,
-          "ttfb_ms": 100
+          "ttfb_ms": 103
         }
       ],
       "examples_label": "Live site response times (slowest first)",
@@ -194,23 +194,23 @@
         {
           "task": "vibe-coach-weekly",
           "last_run": "2026-12-05",
-          "days_stale": 24.1,
+          "days_stale": 25.1,
           "expected_period_days": 1.0,
-          "ratio": 24.1
+          "ratio": 25.1
         },
         {
           "task": "git-sync-fixer",
           "last_run": "2026-12-08",
-          "days_stale": 21.5,
+          "days_stale": 22.4,
           "expected_period_days": 1.0,
-          "ratio": 21.5
+          "ratio": 22.4
         },
         {
           "task": "vercel-deploy-fixer",
           "last_run": "2026-12-09",
-          "days_stale": 20.7,
+          "days_stale": 21.7,
           "expected_period_days": 0.2,
-          "ratio": 124.5
+          "ratio": 130.4
         }
       ],
       "examples_label": "Stale scheduled tasks",
@@ -246,7 +246,7 @@
       "value": "6.0h",
       "raw": {
         "date": "2026-11-29",
-        "total_sessions": 422
+        "total_sessions": 415
       },
       "score": 0,
       "caption": "longest single debug spiral, capped 6h",
